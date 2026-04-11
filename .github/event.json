@@ -1,0 +1,9 @@
+{
+  "pull_request": {
+    "number": 123,
+    "title": "Test PR for AI review",
+    "body": "This is a fixture PR used to test the AI PR review runner.",
+    "base": { "ref": "main" },
+    "head": { "ref": "feature/test" }
+  }
+}
