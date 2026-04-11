@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sku-1001",
+    "name": "Widget A",
+    "sku": "WID-A-100",
+    "quantity": 120,
+    "warehouse": "WH-1",
+    "supplier": "Supplier A",
+    "reorderPoint": 50,
+    "unitPrice": 9.99
+  },
+  {
+    "id": "sku-1002",
+    "name": "Widget B",
+    "sku": "WID-B-200",
+    "quantity": 45,
+    "warehouse": "WH-2",
+    "supplier": "Supplier B",
+    "reorderPoint": 40,
+    "unitPrice": 14.5
+  },
+  {
+    "id": "sku-1003",
+    "name": "Gadget X",
+    "sku": "GDX-001",
+    "quantity": 300,
+    "warehouse": "WH-1",
+    "supplier": "Supplier C",
+    "reorderPoint": 100,
+    "unitPrice": 4.25
+  },
+  {
+    "id": "sku-1004",
+    "name": "Component Z",
+    "sku": "CMP-Z-77",
+    "quantity": 8,
+    "warehouse": "WH-3",
+    "supplier": "Supplier A",
+    "reorderPoint": 20,
+    "unitPrice": 48.0
+  }
+]

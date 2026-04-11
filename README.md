@@ -34,3 +34,27 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## AI PR Review Workflow
+
+This repository includes a GitHub Actions workflow that reviews pull requests using an AI backend and creates a follow-up fix PR in the same repository.
+
+To enable the workflow, add the following secret to your repository settings:
+
+- `HF_API_TOKEN` — Your Hugging Face API token for the inference endpoint.
+
+The workflow runs on pull request events and performs the following steps:
+
+- `npm ci`
+- `npm run build`
+- `npm run lint`
+- `npm test`
+- `node .github/scripts/ai-pr-review.js`
+
+Workflow file:
+
+- `.github/workflows/ai-pr-review.yml`
+
+Support script:
+
+- `.github/scripts/ai-pr-review.js`
